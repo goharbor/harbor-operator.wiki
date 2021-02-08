@@ -399,3 +399,5 @@ sudo kubectl port-forward svc/ingress-nginx-controller -n ingress-nginx --addres
 - login and add datasource loki `http://loki.logging.svc:3100`
 
 - you can filter pod by label `kubernetes_container_name`
+
+- you can collect all other pods' logs by changing `/var/log/containers/*.log`

@@ -237,8 +237,8 @@ data:
     [OUTPUT]
         Name            syslog
         Match           *
-        Host            ${LOG_HOST}
-        Port            ${LOG_PORT}
+        Host            \${LOG_HOST}
+        Port            \${LOG_PORT}
         Mode            udp
         Syslog_Message_Key  message
     [OUTPUT]
@@ -248,10 +248,10 @@ data:
     [OUTPUT]
         Name            loki
         Match           *
-        Host            ${LOG_HOST}
-        Port            ${LOG_PORT}
+        Host            \${LOG_HOST}
+        Port            \${LOG_PORT}
         auto_kubernetes_labels on
-        label_keys      $kubernetes['pod_name'],$kubernetes['container_name'],$kubernetes['namespace_name'],$kubernetes['host']
+        label_keys      \$kubernetes['pod_name'],\$kubernetes['container_name'],\$kubernetes['namespace_name'],\$kubernetes['host']
     [OUTPUT]
         Name  stdout
         Match *

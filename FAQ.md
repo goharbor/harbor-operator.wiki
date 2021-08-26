@@ -2,6 +2,8 @@
 
 is forbidden: cannot set blockOwnerDeletion if an ownerReference refers to a resource you can't set finalizers on
 
+## Context information
+
 ```YAML
 Status:
  Conditions:
@@ -23,3 +25,7 @@ Status:
    Status:               True
    Type:                 InProgress
 ```
+
+## Solution：
+
+> TBD

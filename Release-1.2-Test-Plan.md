@@ -19,8 +19,8 @@
 | Update Spec    | all works fine if enable / disable portal               | sguyennet     |
 | Storage Driver | use azure storage as backend                            | soulseen      | bitsf         |
 | Storage Driver | use google storage as backend                           | soulseen      | bitsf         |
-| Ingress        | add / remove annotations                                | bitsf         |
-| Ingress        | change ingress class                                    | wangcanfengxs |
+| Ingress        | add / remove annotations                                | bitsf         | cndoit18      |
+| Ingress        | change ingress class                                    | wangcanfengxs | cndoit18      |
 | Day 2          | check day 2 configuration                               | chlins        | steven-zou    |
 | Day 2          | check day 2 other function                              | lubronzhan    | steven-zou    |
 

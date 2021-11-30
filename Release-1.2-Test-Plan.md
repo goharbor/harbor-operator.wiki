@@ -13,9 +13,9 @@
 | Update Spec    | all works fine if change admin password                 |               | bitsf         |
 | Update Spec    | all works fine if change minio storage redirect         | bitsf         |
 | Update Spec    | all works fine if change s3 storage redirect            | bitsf         |
-| Update Spec    | it is not allowed to change cache kind                  | cndoit18      | chlins
-| Update Spec    | it is not allowed to change storage kind                | cndoit18      | chlins
-| Update Spec    | it is not allowed to change database kind               | cndoit18      | chlins
+| Update Spec    | it is not allowed to change cache kind                  | cndoit18      | chlins        |  ✔️
+| Update Spec    | it is not allowed to change storage kind                | cndoit18      | chlins        |  ✔️
+| Update Spec    | it is not allowed to change database kind               | cndoit18      | chlins        |  ✔️
 | Update Spec    | all works fine if enable / disable portal               | sguyennet     |
 | Storage Driver | use azure storage as backend                            | soulseen      | bitsf         |
 | Storage Driver | use google storage as backend                           | soulseen      | bitsf         |

@@ -11,12 +11,12 @@
 | Update Spec    | all works fine if add / remove chartmusuem component    | cndoit18      | chlins        | 
 | Update Spec    | all works fine if enable / disable internal tls         | cndoit18      | xiaoyang      |
 | Update Spec    | all works fine if change admin password                 |               | bitsf         |
-| Update Spec    | all works fine if change minio storage redirect         | bitsf         | heww          | 
+| Update Spec    | all works fine if change minio storage redirect         | bitsf         | heww          |  ✔️
 | Update Spec    | all works fine if change s3 storage redirect            | bitsf         | huijun        | 
 | Update Spec    | it is not allowed to change cache kind                  | cndoit18      | chlins        |  ✔️
 | Update Spec    | it is not allowed to change storage kind                | cndoit18      | chlins        |  ✔️
 | Update Spec    | it is not allowed to change database kind               | cndoit18      | chlins        |  ✔️
-| Update Spec    | all works fine if enable / disable portal               | sguyennet     | heww          |
+| Update Spec    | all works fine if enable / disable portal               | sguyennet     | heww          |  ✔️
 | Storage Driver | use azure storage as backend                            | soulseen      | bitsf         |
 | Storage Driver | use google storage as backend                           | soulseen      | bitsf         |
 | Ingress        | add / remove annotations                                | bitsf         | cndoit18      |  ✔️

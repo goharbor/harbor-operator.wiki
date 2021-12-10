@@ -6,9 +6,9 @@
 | Update Harbor  | I can upgrade from v1.1 to 1.2 with standard_stack.yaml |               | canfeng       | 
 | Update Harbor  | I can upgrade from v1.1 to 1.2 with helm                |               | yxxhero       |  ✔️
 | Update Harbor  | Check new tracing function                              | hweiwei       | bitsf         |
-| Update Spec    | all works fine if add / remove trivy component          | cndoit18      | chlins        | 
-| Update Spec    | all works fine if add / remove notary component         | cndoit18      | chlins        | 
-| Update Spec    | all works fine if add / remove chartmusuem component    | cndoit18      | chlins        |          | https://github.com/goharbor/harbor-operator/issues/824|
+| Update Spec    | all works fine if add / remove trivy component          | cndoit18      | chlins        |  ✔️       | https://github.com/goharbor/harbor-operator/issues/825| 
+| Update Spec    | all works fine if add / remove notary component         | cndoit18      | chlins        |  ✔️
+| Update Spec    | all works fine if add / remove chartmusuem component    | cndoit18      | chlins        |  ✔️       | https://github.com/goharbor/harbor-operator/issues/824|
 | Update Spec    | all works fine if enable / disable internal tls         | cndoit18      | xiaoyang      |
 | Update Spec    | all works fine if change admin password                 |               | bitsf         |
 | Update Spec    | all works fine if change minio storage redirect         | bitsf         | heww          |  ✔️

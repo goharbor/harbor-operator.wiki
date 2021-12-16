@@ -1,3 +1,9 @@
+# rotate https cert
+- install cmctl https://github.com/jetstack/cert-manager/releases/
+- renew cert `cmctl renew -n cluster-sample-ns sample-public-certificate`
+- check date `cmctl inspect secret -n cluster-sample-ns sample-public-certificate`
+
+
 # tracing
 ## test jaeger
 - install jaeger

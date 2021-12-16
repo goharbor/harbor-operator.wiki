@@ -10,7 +10,7 @@
 | Update Spec    | all works fine if add / remove notary component         | cndoit18      | chlins        |  ✔️
 | Update Spec    | all works fine if add / remove chartmusuem component    | cndoit18      | chlins        |  ✔️       | https://github.com/goharbor/harbor-operator/issues/824|
 | Update Spec    | all works fine if enable / disable internal tls         | cndoit18      | xiaoyang      |
-| Update Spec    | all works fine if change admin password                 |               | bitsf         |
+| Update Spec    | all works fine if change admin password                 |               | bitsf         |  x       | admin password can only be modified from GUI, secret not work |
 | Update Spec    | all works fine if change minio storage redirect         | bitsf         | heww          |  ✔️
 | Update Spec    | all works fine if change s3 storage redirect            | bitsf         | huijun        | 
 | Update Spec    | it is not allowed to change cache kind                  | cndoit18      | chlins        |  ✔️

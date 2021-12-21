@@ -23,7 +23,7 @@
 | Ingress        | add / remove annotations                                | bitsf         | cndoit18      |  ✔️
 | Ingress        | change ingress class                                    | wangcanfengxs | cndoit18      |  ✔️
 | Day 2          | check day 2 configuration                               | chlins        | steven-zou    |  ✔️       |https://github.com/goharbor/harbor-operator/issues/826 |
-| Day 2          | check day 2 other function                              | lubronzhan    | steven-zou    |
+| Day 2          | check day 2 other function                              | lubronzhan    | steven-zou    |  x       | Blocked：https://github.com/goharbor/harbor-operator/issues/827 | Doc also needs to be refined|
 | Scale          | scale harbor component                                  | lubronzhan    | xiaoyang      |
 | Scale          | scale dependent service (pg,redis,minio)                | lubronzhan    | huijun        |
 

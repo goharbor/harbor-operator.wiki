@@ -19,7 +19,7 @@
 | Update Spec    | it is not allowed to change database kind               | cndoit18      | chlins        |  ✔️
 | Update Spec    | all works fine if enable / disable portal               | sguyennet     | heww          |  ✔️       | https://github.com/goharbor/harbor-operator/issues/823 |
 | Storage Driver | use azure storage as backend                            | soulseen      | bitsf         |  ✔️       |
-| Storage Driver | use google storage as backend                           | soulseen      | bitsf         |
+| Storage Driver | use google storage as backend                           | soulseen      | bitsf         |  ✔️
 | Ingress        | add / remove annotations                                | bitsf         | cndoit18      |  ✔️
 | Ingress        | change ingress class                                    | wangcanfengxs | cndoit18      |  ✔️
 | Day 2          | check day 2 configuration                               | chlins        | steven-zou    |  ✔️       |https://github.com/goharbor/harbor-operator/issues/826 |

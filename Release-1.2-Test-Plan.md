@@ -2,8 +2,8 @@
 
 |     epic       | story                                                   | developer     | tester        |  done    | comment  | 
 |----------------|---------------------------------------------------------|---------------|---------------|----------|----------|
-| Update Harbor  | I can upgrade from v1.1 to 1.2 with full_stack.yaml     |               | canfeng       | 
-| Update Harbor  | I can upgrade from v1.1 to 1.2 with standard_stack.yaml |               | canfeng       | 
+| Update Harbor  | I can upgrade from v1.1 to 1.2 with full_stack.yaml     |               | canfeng       |  ✔️       | minio-operator add  pod antiaffinity, need manual remove it |
+| Update Harbor  | I can upgrade from v1.1 to 1.2 with standard_stack.yaml |               | canfeng       |  ✔️       |          |
 | Update Harbor  | I can upgrade from v1.1 to 1.2 with helm                |               | yxxhero       |  ✔️
 | Update Harbor  | Check new tracing function                              | hweiwei       | bitsf         |  ✔️       |
 | Update Spec    | all works fine if add / remove trivy component          | cndoit18      | chlins        |  ✔️       | https://github.com/goharbor/harbor-operator/issues/825| 

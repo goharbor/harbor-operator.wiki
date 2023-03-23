@@ -9,7 +9,7 @@ We have one bi-weekly recurring Harbor community meeting, at [**9 PM UTC +8**](h
 **Calendar invite**: Get calendar invites to the community meetings, office hours, and other events by joining our distribution lists:
 
 # Slack
-* [harbor-operator-dev](https://cloud-native.slack.com/archives/CUB97PNBF)
+* [#harbor-operator-dev](https://cloud-native.slack.com/archives/CUB97PNBF)
 
 # Mail
 * [harbor-users](https://lists.cncf.io/g/harbor-users/topics)

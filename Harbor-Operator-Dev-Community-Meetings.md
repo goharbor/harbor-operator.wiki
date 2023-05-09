@@ -22,6 +22,17 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+## May 9, 2023
+
+### Attendees
+* [Marcel Mue](https://github.com/MarcelMue) - Marcel - Giant Swarm
+
+### Discussion Topics
+
+* CRD size
+
+### Updates
+
 ## April 11, 2023
 
 ### Attendees

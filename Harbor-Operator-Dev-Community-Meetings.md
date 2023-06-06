@@ -38,7 +38,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Attendees
 * [Marcel Mue](https://github.com/MarcelMue) - Marcel - Giant Swarm
-
+* [Orlin Vasilev](https://github.com/OrlinVasilev) - Orlix - VMware
 ### Discussion Topics
 
 * CRD size

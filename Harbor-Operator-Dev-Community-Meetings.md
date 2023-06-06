@@ -27,6 +27,12 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Attendees
 * [Marcel Mue](https://github.com/MarcelMue) - Marcel - Giant Swarm
 
+### Discussion Topics
+
+* Testing day2 implementation
+
+### Updates
+
 ## May 9, 2023
 
 ### Attendees

@@ -22,6 +22,18 @@ This doc is meant to serve as the “one doc to rule them all” for Harbor comm
 You can find slides of previous meetings on [GitHub](https://github.com/goharbor/community/tree/master/conf-calls). _Visit the [community details page](https://github.com/goharbor/community/blob/master/MEETING_SCHEDULE.md) for schedule, meeting recordings, and additional details._
 If you have anything you’d like to put on the agenda, please do so below for the next meeting:
 
+
+## July 4, 2023
+
+### Attendees
+* [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
+
+### Discussion Topics
+
+* 1.4 release tests
+* CRD installation
+* 1.5 features (what Harbor version? Day2 configurations ?)
+
 ## June 20, 2023
 
 ### Attendees
@@ -33,6 +45,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Day 2 integration tests need to be started before next meeting
 * Rename master branch to main => Done by Yan Wang / Chilins will update documentation
 * Tests need to be done before 1.4 release => Yan Wang will contact maintainers
+* Need to fix the CRD installation issue => Talk about this next time with Marcel
 
 ### Updates
 

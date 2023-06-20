@@ -30,6 +30,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 ### Discussion Topics
 
 * Publish Helm chart to a public repository (Issue [#1007](https://github.com/goharbor/harbor-operator/issues/1007))
+* Day 2 integration tests need to be started before next meeting
 
 ### Updates
 

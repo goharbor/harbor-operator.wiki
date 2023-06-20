@@ -32,6 +32,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Publish Helm chart to a public repository (Issue [#1007](https://github.com/goharbor/harbor-operator/issues/1007)) => Yan Wang and chilins take the subject
 * Day 2 integration tests need to be started before next meeting
 * Rename master branch to main => Done by Yan Wang / Chilins will update documentation
+* Tests need to be done before 1.4 release => Yan Wang will contact maintainers
 
 ### Updates
 

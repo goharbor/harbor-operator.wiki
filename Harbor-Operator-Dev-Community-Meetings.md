@@ -34,6 +34,7 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * 1.4 release tests
 * CRD installation
 * 1.5 features (what Harbor version? Day2 configurations ?)
+* Why each operator version can deploy only 1 Harbor minor version (https://github.com/goharbor/harbor-operator/issues/1053) ?
 
 ## June 20, 2023
 

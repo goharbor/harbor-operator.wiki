@@ -27,7 +27,9 @@ If you have anything you’d like to put on the agenda, please do so below for t
 
 ### Attendees
 * [Thomas Coudert](https://github.com/thcdrt) - [OVHcloud](https://www.ovhcloud.com)
-
+* [Marcel Mue](https://github.com/MarcelMue) - Marcel - Giant Swarm
+* Yan Wang - VMWare
+* Chlins Zhang - VMWare
 
 ### Discussion Topics
 

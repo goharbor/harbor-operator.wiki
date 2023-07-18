@@ -30,7 +30,11 @@ If you have anything you’d like to put on the agenda, please do so below for t
 * Chlins Zhang - VMWare
 
 ### Discussion Topics
-* 
+* Operator 1.4 basic tests ok => Need to update documentation
+* Day 2 tests => Still ongoing, having some issues to use it
+* Recreate 1.4 branch based on main branch
+* Merge Marcel PR about helm dependency after having recreated 1.4 release branch
+* Need to refine day 2 operations in next release (1.5) 
 
 ## July 4, 2023
 
